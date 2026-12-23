@@ -9,6 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8772468487138455882}
+  - component: {fileID: 8253425131522874460}
   m_Layer: 0
   m_Name: Chunk Prefab
   m_TagString: Untagged
@@ -36,6 +37,28 @@ Transform:
   - {fileID: 1815285390744382486}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8253425131522874460
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2459325002810043431}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89d3a72fbad627e44b7c5e6f30288f92, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Chunk
+  fencePrefab: {fileID: 463644696979490393, guid: ea9044530112af44ca6d848d7f141bb7, type: 3}
+  applePrefab: {fileID: 4242924904097588772, guid: e41484a7ca82ebb4ea5e85f7e5ef13bf, type: 3}
+  coinPrefab: {fileID: 4671580101028235772, guid: c250312b3b3bf444b9226d4bc4b952c4, type: 3}
+  lanes:
+  - -3
+  - 0
+  - 3
+  appleSpawnChance: 0.3
+  coinSpawnChance: 0.5
+  coinSeperationLength: 2
 --- !u!1 &5010057279389620695
 GameObject:
   m_ObjectHideFlags: 0
