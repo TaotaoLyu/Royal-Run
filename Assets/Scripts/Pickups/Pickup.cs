@@ -1,11 +1,23 @@
 using UnityEngine;
 
-public class Pickup : MonoBehaviour
+public abstract class Pickup : MonoBehaviour
 {
-    const string playerString="Player";
+    [SerializeField] float rotationSpeed = 100f;
+    const string playerString = "Player";
+
+    void Update()
+    {
+        transform.Rotate(0f, rotationSpeed * Time.deltaTime, 0f);
+    }
     void OnTriggerEnter(Collider other)
     {
-        if(other.CompareTag(playerString))
-            Debug.Log(other.gameObject.name);  
+        if (other.CompareTag(playerString))
+        {
+            onPickup();
+            Destroy(gameObject);
+        }
     }
+
+    protected abstract void onPickup();
+
 }

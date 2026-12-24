@@ -8,6 +8,8 @@ public class LevelGenerator : MonoBehaviour
     [SerializeField] int startingChunksAmount = 12;
     [SerializeField] float chunkLength = 10f;
     [SerializeField] float moveSpeed = 8f;
+    [SerializeField] float minmoveSpeed = 4f;
+    [SerializeField] CameraController cameraController;
 
     // GameObject[] chunks=new GameObject[12];
     List<GameObject> chunks = new List<GameObject>();
@@ -15,12 +17,25 @@ public class LevelGenerator : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        GlobalManager.Instance.levelGenerator=this;
         SpawnChunks();
     }
 
     void Update()
     {
         MoveChunks();
+    }
+
+    public void changMoveSpeedAmount(float speedAmount)
+    {
+        float tmp=moveSpeed;
+        moveSpeed+=speedAmount;
+        if(moveSpeed<minmoveSpeed)
+            moveSpeed=minmoveSpeed;
+
+        Physics.gravity=new Vector3(Physics.gravity.x, Physics.gravity.y, Physics.gravity.z-(moveSpeed-tmp));
+        cameraController.ChangeCameraFov(speedAmount);
+
     }
     private void SpawnChunks()
     {
