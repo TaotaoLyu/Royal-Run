@@ -4,6 +4,7 @@ using UnityEngine;
 
 public class CameraController : MonoBehaviour
 {
+    [SerializeField] ParticleSystem particleSystem;
     [SerializeField] float minFov = 35f;
     [SerializeField] float maxFov = 85f;
     [SerializeField] float zoomDuration = 0.35f;
@@ -33,6 +34,9 @@ public class CameraController : MonoBehaviour
         }
 
         fovCoroutine = StartCoroutine(ChangeFovRoutine());
+
+        if(speedAmount>0)
+            particleSystem.Play();
     }
 
     IEnumerator ChangeFovRoutine()

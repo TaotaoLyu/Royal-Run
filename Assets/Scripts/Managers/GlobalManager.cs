@@ -2,7 +2,6 @@ using UnityEngine;
 
 public class GlobalManager : MonoBehaviour
 {
-
     public static GlobalManager Instance { get; private set; }
     public LevelGenerator levelGenerator { get; set; }
 
@@ -14,6 +13,11 @@ public class GlobalManager : MonoBehaviour
             return;
         }
         Instance = this;
-        DontDestroyOnLoad(gameObject);
+        // DontDestroyOnLoad(gameObject);
     }
+
+
+
+
+
 }
