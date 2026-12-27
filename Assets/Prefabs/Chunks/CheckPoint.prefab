@@ -579,6 +579,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: CheckPoint
       objectReference: {fileID: 0}
+    - target: {fileID: 8253425131522874460, guid: a6e515cddeeccc54ab8ac7f6eca8b552, type: 3}
+      propertyPath: coinSpawnChance
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8253425131522874460, guid: a6e515cddeeccc54ab8ac7f6eca8b552, type: 3}
+      propertyPath: appleSpawnChance
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8772468487138455882, guid: a6e515cddeeccc54ab8ac7f6eca8b552, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -674,6 +682,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Checkpoint
   checkpointTimeExtension: 5
+  obstacleDecreaseTimeAmount: 0.02
 --- !u!65 &420826162137257685
 BoxCollider:
   m_ObjectHideFlags: 0

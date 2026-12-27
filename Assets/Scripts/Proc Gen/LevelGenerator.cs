@@ -19,7 +19,7 @@ public class LevelGenerator : MonoBehaviour
     [SerializeField] float chunkLength = 10f;
     [SerializeField] float moveSpeed = 8f;
     [SerializeField] float minMoveSpeed = 4f;
-    [SerializeField] float maxmoveSpeed = 20f;
+    [SerializeField] float maxMoveSpeed = 20f;
     [SerializeField] float minGravityZ = -22f;
     [SerializeField] float maxGravityZ = -2f;
     // GameObject[] chunks=new GameObject[12];
@@ -41,7 +41,7 @@ public class LevelGenerator : MonoBehaviour
     public void changMoveSpeedAmount(float speedAmount)
     {
         float newMoveSpeed = moveSpeed + speedAmount;
-        newMoveSpeed = Mathf.Clamp(newMoveSpeed, minMoveSpeed, maxmoveSpeed);
+        newMoveSpeed = Mathf.Clamp(newMoveSpeed, minMoveSpeed, maxMoveSpeed);
         if (moveSpeed != newMoveSpeed)
         {
             moveSpeed = newMoveSpeed;
